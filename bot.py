@@ -108,7 +108,7 @@ async def generate_recipes(message: types.Message, text_input: str = None, audio
             contents.append(f"Продукты пользователя: {text_input}")
 
         response = ai_client.models.generate_content(
-            model="gemini-2.5-flash",
+            model="gemini-3.5-flash-lite",
             contents=contents,
             config=genai_types.GenerateContentConfig(
                 system_instruction=SYSTEM_PROMPT,
